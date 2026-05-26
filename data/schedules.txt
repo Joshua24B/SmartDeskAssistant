@@ -1,0 +1,2 @@
+B1:65:48:06,John,9:00 Planning,10:00 Deep Work,12:00 Lunch,14:00 Meetings,16:00 Focus,18:00 Done
+37:D5:FA:05,Sarah,10:00 Team Sync,11:00 Coding,13:00 Lunch,15:00 Client Call,17:00 Wrap Up,19:00 Done
